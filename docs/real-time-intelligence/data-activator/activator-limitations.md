@@ -4,7 +4,7 @@ description: Learn about the limitations of using Activator in your applications
 ms.topic: concept-article
 ms.custom: FY25Q1-Linter
 ms.search.form: product-reflex
-ms.date: 04/17/2026
+ms.date: 07/08/2026
 ai-usage: ai-assisted
 #customer intent: As a Fabric user I want to learn about Activator limitations so that I can know when I can use it appropriately.
 ---
@@ -90,6 +90,13 @@ To check if the recipient's domain is one of the verified domains, visit [Azure 
 ## Allowed chats and channels for Teams notifications
 
 For Teams group chats, you can select only recently active chats. If the chat you want doesn't appear in Activator, send a message to the chat to make it recently active. For Teams channels, you see and can select only shared channels. You can't send messages to [private channels](https://aka.ms/TeamsPrivateChannel).
+
+## Maximum rules per Activator item
+
+Each Fabric [!INCLUDE [fabric-activator](../includes/fabric-activator.md)] item supports a maximum of 500 rules. This limit applies per [!INCLUDE [fabric-activator](../includes/fabric-activator.md)] item (artifact), regardless of the data source used to create the rules (Power BI reports, eventstreams, KQL querysets, or Real-Time Dashboards). If you reach this limit, create additional rules in a separate [!INCLUDE [fabric-activator](../includes/fabric-activator.md)] item.
+
+> [!NOTE]
+> This limit applies to Fabric [!INCLUDE [fabric-activator](../includes/fabric-activator.md)] rules and is separate from Power BI dashboard data alerts.
 
 ## Maximum number of events per second
 
